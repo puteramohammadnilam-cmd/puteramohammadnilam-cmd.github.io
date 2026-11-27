@@ -1,0 +1,5 @@
+.DS_Store
+_archive/
+# older voxel art no page uses any more
+art/myflood.webp
+art/myflood-720.webp

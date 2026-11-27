@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Election War Room, Putera M. Nilam</title>
+<meta name="description" content="A data dashboard I built for a political party's election campaign in Johor. Every seat on one map, with one click reports.">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://puteramohammadnilam-cmd.github.io/war-room.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Putera M. Nilam">
+<meta property="og:title" content="Election War Room, Putera M. Nilam">
+<meta property="og:description" content="A data dashboard I built for a political party's election campaign in Johor. Every seat on one map, with one click reports.">
+<meta property="og:url" content="https://puteramohammadnilam-cmd.github.io/war-room.html">
+<meta property="og:image" content="https://puteramohammadnilam-cmd.github.io/art/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Voxel Johor Bahru waterfront with shophouses and a waterfall into the strait">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&family=Plus+Jakarta+Sans:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<img class="backdrop" src="art/backdrop.webp" width="640" height="427" alt="" aria-hidden="true" fetchpriority="low" decoding="async">
+
+<div class="page">
+  <header class="top wrap" id="top">
+    <a class="brand" href="index.html"><svg class="logo" viewBox="0 0 14 14" aria-hidden="true" focusable="false"><rect width="14" height="14" rx="3" fill="#2F6B26"/><rect width="14" height="12.6" rx="3" fill="#3B7F2E"/><path fill="#FBF3E4" transform="translate(.5 .2)" d="M4 3h4v1H4zM4 4h1v6H4zM8 4h1v2H8zM5 6h3v1H5z"/></svg>Putera M. Nilam</a>
+    <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg><span class="sr">Menu</span></button>
+    <nav id="site-nav" aria-label="Main navigation">
+      <ul>
+        <li class="dd">
+          <a class="nl" href="work.html" aria-current="page">Work</a><button class="dd-btn" type="button" aria-expanded="false" aria-controls="dd-work"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"/></svg><span class="sr">Show case studies</span></button>
+          <ul class="dd-menu" id="dd-work">
+            <li><a href="work.html"><span class="dd-t">All work</span><span class="dd-d">Every project in one place</span></a></li>
+            <li><a href="myflood.html"><span class="dd-t">MyFlood</span><span class="dd-d">Flood depth and cost, shop by shop</span></a></li>
+            <li><a href="war-room.html" aria-current="page"><span class="dd-t">Election War Room</span><span class="dd-d">A party's election data on one map</span></a></li>
+            <li><a href="podium.html"><span class="dd-t">Podium</span><span class="dd-d">The system my agency runs on</span></a></li>
+            <li><a href="podium-ads.html"><span class="dd-t">Podium Ads</span><span class="dd-d">Paid ads, with a person in the loop</span></a></li>
+            <li><a href="channels.html"><span class="dd-t">PAKSI and SAKTI</span><span class="dd-d">How I run two channels</span></a></li>
+          </ul>
+        </li>
+        <li><a class="nl" href="notes.html">Notes</a></li>
+        <li><a class="nl" href="about.html">About</a></li>
+        <li><a class="nl" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="hello" href="contact.html" aria-label="Say hello: go to the contact page"><span class="hello-bubble" aria-hidden="true">Say hello</span><span class="hello-face" aria-hidden="true"></span></a>
+  </header>
+
+  <main id="main">
+
+  <section class="phead wrap cs-hero" aria-labelledby="wr-h">
+    <p class="eyebrow">CASE STUDY. DATA PLATFORM. 2026</p>
+    <h1 class="pt" id="wr-h">Election War Room</h1>
+    <p class="lead cs-lead">A data dashboard for a political party's election campaign in Johor.</p>
+    <p class="soft">The client stays private, so the screens below are a mockup with invented data, laid out like the real thing. What I can show is how it works.</p>
+  </section>
+
+  <section class="wrap cs-shot" aria-label="A mockup of the dashboard">
+    <figure class="shot">
+      <div class="shot-pair">
+        <div class="shot-frame"><img src="art/warroom.webp" srcset="art/warroom-720.webp 720w, art/warroom.webp 1440w" sizes="(max-width: 899px) 92vw, 840px" width="1440" height="900" alt="Mockup of the war room dashboard with invented data: a campaign summary, the closest seats, a district map, and charts for age mix and support" fetchpriority="high" decoding="async"></div>
+        <div class="shot-frame phone"><img src="art/warroom-phone.webp" width="600" height="1298" alt="The same mockup dashboard on a phone" loading="lazy" decoding="async"></div>
+      </div>
+      <figcaption class="note">A mockup with invented seats and numbers, in the same layout as the live build. No real data, names or party colours.</figcaption>
+    </figure>
+    <ul class="figs">
+      <li><span class="fig-n">26</span><span class="fig-l">parliamentary seats</span></li>
+      <li><span class="fig-n">56</span><span class="fig-l">state seats</span></li>
+      <li><span class="fig-n">5</span><span class="fig-l">levels to drill into, from state down to locality</span></li>
+      <li><span class="fig-n">1</span><span class="fig-l">click for the full report: PDF, slides and spreadsheets</span></li>
+    </ul>
+  </section>
+
+  <section class="section cs-sec" aria-labelledby="wr-gap">
+    <div class="wrap"><div class="g12">
+      <div class="cs-label"><p class="eyebrow">THE GAP</p><h2 id="wr-gap">A campaign runs on spreadsheets nobody can read.</h2></div>
+      <div class="cs-body">
+        <p>Election data reaches a party team as a pile of files: the official electoral roll, the party's own lists, past results, each in its own format. Before anyone can ask a simple question, someone spends days stitching it together.</p>
+        <p>The war room does the stitching once. Every file rolls into one tree of Johor: state, parliamentary seat, state seat, polling district and locality.</p>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section cs-sec" aria-labelledby="wr-what">
+    <div class="wrap"><div class="g12">
+      <div class="cs-label"><p class="eyebrow">WHAT IT DOES</p><h2 id="wr-what">From the state down to the neighbourhood.</h2></div>
+      <div class="cs-body">
+        <ol class="steps">
+          <li><div><strong>Start with the state.</strong> One summary of Johor, with the closest seats flagged first.</div></li>
+          <li><div><strong>Drill down.</strong> Click from parliamentary seat to state seat to polling district, and the whole dashboard follows.</div></li>
+          <li><div><strong>Read the mix.</strong> Young voters, community and age mix, and how support has moved since the last state election.</div></li>
+          <li><div><strong>Take it to the meeting.</strong> One click builds the report as a PDF, a slide deck and spreadsheets.</div></li>
+          <li><div><strong>Use it in the field.</strong> Rebuilt for phones, because a lot of this work happens away from a desk.</div></li>
+          <li><div><strong>Learn it fast.</strong> A guided tour, a glossary and an FAQ, written in the Malay and English mix the team actually speaks.</div></li>
+        </ol>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section cs-sec" aria-labelledby="wr-care">
+    <div class="wrap">
+      <div class="panel">
+        <div>
+          <div class="chips"><span class="chip">HANDLED WITH CARE</span></div>
+          <h2 id="wr-care">Sensitive data, tight doors.</h2>
+          <p>Everyone logs in with their own role and their own patch of the map. Bad data gets blocked before it saves, and more than 100 automated tests guard every change.</p>
+          <p class="panel-note">The same care is why this page shows a mockup and no names.</p>
+        </div>
+        <div class="says">
+          <div><span class="micro">WHO SEES WHAT</span><p>Their own area, nothing more.</p></div>
+          <div><span class="micro">VIEW ONLY ACCOUNTS</span><p>Can look. Can't download.</p></div>
+          <div><span class="micro">VOTER SEARCH</span><p>Operators only. No bulk export.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section cs-sec" aria-labelledby="wr-hood">
+    <div class="wrap"><div class="g12">
+      <div class="cs-label"><p class="eyebrow">UNDER THE HOOD</p><h2 id="wr-hood">What it's made of.</h2>
+        <ul class="chips cs-chips">
+          <li class="chip">Python</li><li class="chip">FastAPI</li><li class="chip">Alpine.js</li><li class="chip">ApexCharts</li><li class="chip">Leaflet</li><li class="chip">Render</li>
+        </ul>
+      </div>
+      <div class="cs-body">
+        <p>A FastAPI backend with signed sessions and per user roles. The front end runs on self hosted libraries, after one browser's tracking protection blocked the chart libraries from a public CDN and blanked every chart.</p>
+        <p>Reports are built on the server: a PDF, a native slide deck and spreadsheets, zipped into one download.</p>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section cs-sec" aria-labelledby="wr-brief">
+    <div class="wrap"><div class="g12">
+      <div class="cs-label"><p class="eyebrow">THE BRIEF</p><h2 id="wr-brief">Discretion is part of the job.</h2></div>
+      <div class="cs-body">
+        <p>I can't name the client or show the data, and that's how it should be. If your team needs something like this, get in touch.</p>
+        <div class="cta cs-cta">
+          <a class="tlink" href="contact.html">Say hello <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
+          <a class="tlink" href="work.html">Back to all work <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <nav class="wrap next-wrap" aria-label="Next case study">
+    <a class="next" href="podium-ads.html"><span class="eyebrow">NEXT CASE STUDY</span><span class="next-t">Podium Ads</span><span class="next-l">Paid ads, with a person in the loop.</span><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
+  </nav>
+</main>
+
+  <footer class="wrap">
+    <div class="foot-in micro">
+      <p>&copy; 2026 Putera M. Nilam. Built block by block in Johor Bahru. Visits are counted with Google Analytics.</p>
+      <ul class="foot-links">
+        <li><a href="notes.html">Notes</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="https://www.linkedin.com/in/puteramohdnilam/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://github.com/puteramohammadnilam-cmd" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="#top">Back to top</a></li>
+      </ul>
+    </div>
+  </footer>
+</div>
+
+<script src="site.js" defer></script>
+</body>
+</html>
